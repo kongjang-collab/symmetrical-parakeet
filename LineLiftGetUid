@@ -20,7 +20,7 @@
     </main>
 
     <script>
-      const liffId = "LINE_LIFF_ID";
+      const liffId = "2009318182-PqwFblBN";
 
       liff.ready
         .then(() => {
@@ -37,6 +37,7 @@
 // `
 // https://docs.google.com/forms/d/e/1FAIpQLSf9wXM_cSpQgFgti60ebRkvtcYH8v-JiN9irHaMTYLTW6yT5A/viewform?usp=pp_url&entry.475360626=${profile.userId}
 // `
+`https://docs.google.com/forms/d/e/1FAIpQLSeayck8vpL5skfYdH2Xl2KsIEb71QMtaPhXDekLQFj45TTsXg/viewform?usp=pp_url&entry.1468419069=${profile.userId}`
           );
         });
 
